@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InConcreto ICF: paredes e lajes de EPS e concreto armado</title>
+<meta name="description" content="Fôrmas ICF flatwall em EPS para paredes, lajes e divisórias. Veja o bloco em 3D, monte sua planta no simulador e acompanhe custo e prazo da estrutura.">
+<link rel="canonical" href="https://www.inconcreto.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="InConcreto: isopor por fora, concreto armado por dentro">
+<meta property="og:description" content="Sistema construtivo ICF flatwall. Bloco em 3D, simulador de planta, custo e prazo.">
+<meta property="og:image" content="https://fablegomuscu.github.io/inconcreto/img/capa.jpg">
+<meta name="theme-color" content="#0a6a3b">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="pular" href="#produtos">Ir para o conteúdo</a>
+
+<header id="topo" data-tom="claro">
+  <a class="logo" href="#inicio" aria-label="InConcreto, início"><img src="img/logo-branco.webp" alt="InConcreto ICF flatwall" width="560" height="286"><img class="cor" src="img/logo.webp" alt="" width="560" height="286"></a>
+  <nav id="menu" aria-label="Principal">
+    <a href="#sistema">Sistema</a><a href="#produtos">Produtos</a><a href="#simulador">Simulador</a><a href="#obras">Obras</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a>
+  </nav>
+  <a class="bt cheio" href="#simulador">Simular minha obra</a>
+  <button id="abre" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="rotulos" aria-hidden="true"><svg></svg></div>
+
+<main>
+<div id="jornada">
+  <div class="palco"><img src="img/blocos.webp" alt="Dois blocos ICF InConcreto com conectores e vergalhões" class="reserva"></div>
+
+  <section class="ch" id="inicio" style="--h:170">
+    <div class="pin">
+      <h1><span>Isopor por fora.</span> <span>Concreto armado por dentro.</span></h1>
+      <p>A InConcreto fabrica fôrmas ICF flatwall: blocos leves de EPS que se encaixam, recebem o concreto de uma só vez e ficam na parede como isolamento.</p>
+      <p class="acoes"><a class="bt claro" href="#simulador">Simular minha obra</a> <a class="bt vazio" href="#sistema">Ver como funciona</a></p>
+    </div>
+  </section>
+
+  <section class="ch" id="sistema" style="--h:220">
+    <div class="pin">
+      <h2 class="abre-letra">Um bloco, quatro peças</h2>
+      <p>Duas placas de EPS com encaixes, conectores plásticos, aço e concreto. Cada placa mede 103 × 32 × 6 cm e pesa cerca de meio quilo.</p>
+      <ul class="so-leitor"><li>Placa de EPS de 103 × 32 × 6 cm</li><li>Conector plástico, que define a espessura da parede</li><li>Aço: vergalhão, tela soldada ou macrofibra</li><li>Núcleo maciço de concreto fck 25 MPa</li></ul>
+    </div>
+  </section>
+
+  <section class="ch" style="--h:240">
+    <div class="pin">
+      <h2>Encaixa, nivela, sobe</h2>
+      <p>As placas são montadas a seco. Bastam serrote, martelo de borracha, nível, prumo e furadeira, e a equipe aprende em um dia de formação. Mudou de ideia? O vão se recorta antes de concretar.</p>
+      <p class="medida"><b id="nblocos">1</b> <span>blocos montados<br>de 36 nesta parede de 12 m²</span></p>
+    </div>
+  </section>
+
+  <section class="ch" style="--h:260">
+    <div class="pin">
+      <h2 id="nivel">Uma só concretagem</h2>
+      <p>Paredes e laje recebem o concreto na mesma operação, bombeado ou feito na obra. Resulta um núcleo maciço e monolítico, sem tijolo, sem pilar e sem viga.</p>
+      <p class="medida"><b id="altura">0,00 m</b> <span>altura do concreto<br>fck 25 MPa, brita 0</span></p>
+    </div>
+  </section>
+
+  <section class="ch tinta" style="--h:230">
+    <div class="pin">
+      <h2>Do radier à platibanda</h2>
+      <p>O mesmo encaixe faz baldrame, parede, piscina, cisterna e muro de contenção. Serve para casas, prédios de até 6 andares, galpões e câmaras frigoríficas.</p>
+    </div>
+  </section>
+
+  <section class="ch tinta" style="--h:300">
+    <div class="pin">
+      <h2>Laje em prancha, vãos de até 8 m</h2>
+      <p>Pranchas de EPS de 200 × 50 × 13 cm, com 1,5 kg cada, formam as nervuras. Vigotas e capa são concretadas juntas, e dutos passam pelo isopor.</p>
+    </div>
+  </section>
+
+  <section class="ch tinta" style="--h:240">
+    <div class="pin">
+      <h2>Recebe qualquer acabamento</h2>
+      <p>Reboco, cerâmica, pedra, gesso acartonado, lâmina metálica. As ranhuras da placa dispensam o chapisco, e elétrica e hidráulica entram em sulcos recortados no EPS.</p>
+    </div>
+  </section>
+
+  <section class="ch" style="--h:210">
+    <div class="pin">
+      <h2>E a casa fica fresca</h2>
+      <p>O EPS isola dos dois lados. No meio, a massa de concreto guarda energia e suaviza a diferença entre o dia e a noite.</p>
+      <p class="acoes"><a class="bt claro" href="#simulador">Montar a minha planta</a></p>
+    </div>
+  </section>
+</div>
+
+<section id="tempo" class="faixa branco">
+  <div class="tempo-t">
+    <h2>100 m² de parede em 25 horas, não em 100</h2>
+    <p>Ritmo de duas pessoas, do primeiro bloco à concretagem: 10 a 21 minutos por metro quadrado, contra 60 a 72 minutos com estrutura e tijolo.</p>
+  </div>
+  <div class="horas">
+    <div><h3><b>25 h</b> InConcreto</h3><div class="grade icf" role="img" aria-label="25 horas de trabalho com InConcreto"></div></div>
+    <div><h3><b>100 h</b> estrutura e tijolo</h3><div class="grade tij" role="img" aria-label="100 horas de trabalho com tijolo"></div></div>
+  </div>
+  <div class="tres">
+    <p><b>1 dia</b> de formação para começar a montar, com ou sem experiência</p>
+    <p><b>5%</b> de desperdício de material na obra, contra 15% com tijolo</p>
+    <p><b>45 dB</b> de isolamento acústico e 2 horas de resistência ao fogo na parede acabada</p>
+  </div>
+  <p class="nota">Dados técnicos InConcreto.</p>
+</section>
+
+<section id="produtos">
+  <div class="prod">
+    <div class="prod-t">
+      <h2>Três produtos, uma obra inteira</h2>
+      <div class="abas" role="tablist" aria-label="Produto">
+        <button role="tab" id="aba0" aria-controls="ficha" aria-selected="true">Bloco estrutural</button><button role="tab" id="aba1" aria-controls="ficha" aria-selected="false" tabindex="-1">Prancha de laje</button><button role="tab" id="aba2" aria-controls="ficha" aria-selected="false" tabindex="-1">Placa divisória</button>
+      </div>
+      <div id="ficha" role="tabpanel" aria-labelledby="aba0"></div>
+    </div>
+    <div class="vista" id="vprod" role="img" aria-label="Modelo 3D do produto. Arraste para girar."><div class="etapa" id="petapa" role="group" aria-label="Etapa"></div><span class="dica">Arraste para girar</span></div>
+  </div>
+</section>
+
+<section id="simulador">
+  <div class="sim-cab">
+    <h2>Desenhe a planta, veja a obra e o custo</h2>
+    <p>Arraste as bordas da planta, toque nas paredes para trocar janela e porta, e acompanhe a estrutura subir dia a dia.</p>
+  </div>
+  <div class="sim">
+    <div class="painel">
+      <div class="modelos" id="modelos" role="group" aria-label="Modelo de partida"></div>
+      <div class="planta"><svg id="planta" role="group" aria-label="Planta baixa editável"></svg></div>
+      <div class="campos">
+        <label>Largura <output id="oW"></output><input type="range" id="sW" min="4" max="20" step="0.1"></label>
+        <label>Profundidade <output id="oD"></output><input type="range" id="sD" min="4" max="24" step="0.1"></label>
+        <label>Pavimentos <output id="oA"></output><input type="range" id="sA" min="1" max="6" step="1"></label>
+        <label>Duplas na obra <output id="oE"></output><input type="range" id="sE" min="1" max="6" step="1"></label>
+        <label>Espessura da parede<select id="sT"><option value="18">18 cm</option><option value="20">20 cm</option><option value="22">22 cm</option><option value="24">24 cm</option></select></label>
+        <label>Pé-direito<select id="sP"><option value="2.56">2,56 m (8 fiadas)</option><option value="2.88">2,88 m (9 fiadas)</option><option value="3.2">3,20 m (10 fiadas)</option><option value="3.52">3,52 m (11 fiadas)</option></select></label>
+        <label class="largo">Estado da obra<select id="sU"></select></label>
+      </div>
+    </div>
+    <div class="obra">
+      <div class="vista" id="vsim" role="img" aria-label="Obra em 3D. Arraste para girar."></div>
+      <div class="hud"><p><span id="hdia">Dia 0</span><b id="hcusto">R$ 0</b><em id="hetapa"></em></p></div>
+      <div class="tempo-ctl"><button id="play" class="bt cheio" aria-label="Construir a obra">Construir</button><input type="range" id="dia" min="0" max="10" step="0.02" aria-label="Dia da obra"><button id="acab" class="bt linha" aria-pressed="false">Acabada</button></div>
+    </div>
+    <div class="custos">
+      <div class="total"><p>Estrutura em ICF, material e montagem</p><b id="total">R$ 0</b><span id="totm2"></span></div>
+      <div class="pilha" id="pilha" aria-hidden="true"></div>
+      <div class="rolar"><table id="itens"><thead><tr><th>Item</th><th>Quantidade</th><th>Preço unitário</th><th>Total</th></tr></thead><tbody></tbody></table></div>
+      <p class="nota" id="fonte"></p>
+    </div>
+    <div class="crono">
+      <h3 id="cronot"></h3>
+      <div id="gantt"></div>
+      <p id="comp" class="comp"></p>
+      <div class="ref"><h3>Casa completa, ordem de grandeza</h3><dl id="refs"></dl><p class="nota">Etapa cinza equivale a cerca de 1/3 da obra (InConcreto). O restante usa 2/3 do custo médio oficial do estado.</p></div>
+    </div>
+    <div class="saida">
+      <a class="bt cheio" id="zap" target="_blank" rel="noopener" href="https://wa.me/5521969920175">Enviar esta simulação pelo WhatsApp</a>
+      <button class="bt linha" id="csv">Baixar planilha</button><button class="bt linha" id="svg">Baixar planta</button><button class="bt linha" id="zera">Recomeçar</button>
+      <details><summary>O que entra e o que não entra no cálculo</summary><p>Entram radier de 12 cm, paredes, lajes em prancha, divisórias, aço, concreto e montagem. Não entram terreno, projetos, taxas, escoramento, frete, esquadrias, instalações, acabamentos e BDI. Premissas: 5% de perda, 0,09 m³ de concreto por m² de laje, 1,5 kg de aço por m² de parede e 2,5 kg por m² de laje, além da tela soldada, 3 dias de radier e 3 dias de cura inicial entre pavimentos. É um pré-orçamento: o cálculo estrutural da sua obra define os valores finais.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="desempenho" class="faixa noite">
+  <div class="term">
+    <div>
+      <h2>O calor para no isopor</h2>
+      <p>O gráfico mostra a temperatura dentro da parede, camada por camada, com 24 °C no ambiente. Mude o calor lá fora.</p>
+      <label class="desl">Temperatura externa <output id="oTe">38 °C</output><input type="range" id="sTe" min="26" max="46" step="1" value="38"></label>
+      <dl class="placar"><div><dt>Face interna com ICF</dt><dd id="tIcf"></dd></div><div class="q"><dt>Face interna com tijolo</dt><dd id="tTij"></dd></div><div><dt>Calor que atravessa, ICF</dt><dd id="qIcf"></dd></div><div class="q"><dt>Calor que atravessa, tijolo</dt><dd id="qTij"></dd></div></dl>
+    </div>
+    <svg id="graf" role="img" aria-label="Perfil de temperatura através da parede"></svg>
+  </div>
+  <p class="nota">Cálculo em regime permanente, sem sol direto. ICF de 24 cm: duas placas de 6 cm com condutividade 0,031 W/m·K, resultando em U próximo de 0,24 W/m²K. Tijolo furado com reboco: U próximo de 2,5 W/m²K, conforme a biblioteca de componentes do LabEEE/UFSC.</p>
+  <div class="ficha2">
+    <div><h3>Parede</h3><dl><div><dt>Transmitância</dt><dd>0,16 a 0,33 W/m²K</dd></div><div><dt>Ruído aéreo</dt><dd>Rw 45 dB</dd></div><div><dt>Corta-fogo</dt><dd>2 horas</dd></div><div><dt>Peso acabado</dt><dd>90 a 220 kg/m²</dd></div></dl></div>
+    <div><h3>EPS</h3><dl><div><dt>Condutividade</dt><dd>0,031 W/m·K</dd></div><div><dt>Classe</dt><dd>F, com retardante de chama</dd></div><div><dt>Densidade</dt><dd>28 kg/m³ parede, 12 kg/m³ laje</dd></div><div><dt>Garantia de fábrica</dt><dd>50 anos</dd></div></dl></div>
+    <div><h3>Normas de referência</h3><dl><div><dt>NBR 16055</dt><dd>paredes de concreto moldadas no local</dd></div><div><dt>NBR 15575</dt><dd>desempenho de edificações</dd></div><div><dt>NBR 11948</dt><dd>EPS para construção</dd></div><div><dt>ASTM E2634</dt><dd>sistemas ICF flat wall</dd></div></dl></div>
+  </div>
+</section>
+
+<section id="obras" class="branco">
+  <div class="faixa-t"><h2>Obras de verdade</h2><div class="setas"><button id="ant" class="bt linha" aria-label="Fotos anteriores">←</button><button id="prox" class="bt linha" aria-label="Próximas fotos">→</button></div></div>
+  <div class="galeria" id="galeria" tabindex="0" aria-label="Fotos de obras"></div>
+</section>
+
+<section id="empresa" class="faixa eps">
+  <div class="emp">
+    <div>
+      <h2>Nascida entre a França e o Rio</h2>
+      <p>Em 2004, o arquiteto brasileiro Flavio Calazans e o francês Eric Fonbelle, da ICF Euromac2, imaginaram um ICF mais simples de montar, transportar e estocar. De volta ao Brasil, Flavio desenhou e ensaiou o bloco maciço, o flatwall, com placas soltas que viajam empilhadas.</p>
+      <p>Hoje a fabricação de EPS e ABS é feita em Minas Gerais, São Paulo e Rio de Janeiro. A equipe calcula quantidades, prazos e estrutura, e acompanha a obra no canteiro ou a distância.</p>
+      <p class="acoes"><a class="bt linha" href="https://www.youtube.com/watch?v=mav-iD9c3VU" target="_blank" rel="noopener">Ver o vídeo de 2026</a> <a class="bt linha" href="https://www.instagram.com/icf.inconcreto" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+    <ol class="linha-t">
+      <li><b>2004</b> A ideia nasce na França, com a Euromac2</li>
+      <li><b>2011</b> Estreia no mercado brasileiro, na Feicon, em São Paulo</li>
+      <li><b>2013</b> “Casas montadas como Legos”, no caderno Morar Bem de O Globo</li>
+      <li><b>2014</b> Presença na feira Construir Rio</li>
+      <li><b>2026</b> Oficinas práticas de montagem em Areal, no estado do Rio</li>
+    </ol>
+  </div>
+  <figure class="cita"><blockquote>“A sensação ao entrar numa casa erguida com EPS é a mesma de entrar numa igreja. Há sempre frescor no ambiente.”</blockquote><figcaption>Elias Camilo, da InConcreto, em O Globo, 4 de agosto de 2013</figcaption></figure>
+</section>
+
+<section id="duvidas" class="faixa branco">
+  <div class="duv"><h2>Perguntas de quem vai construir</h2><div id="faq"></div></div>
+  <div class="docs"><h2>Documentos</h2><ul id="docs"></ul></div>
+</section>
+
+<section id="consultor" class="faixa terra">
+  <div class="cons"><h2>Seja consultor InConcreto</h2><div><p>Aprenda a orçar, gerenciar e montar obras em ICF. A formação é on-line ou no canteiro, sem taxa de adesão nem franquia, com política territorial e condições para arquitetos, engenheiros, técnicos e construtores.</p><p class="acoes"><a class="bt claro" target="_blank" rel="noopener" href="https://wa.me/5521969920175?text=Ol%C3%A1!%20Quero%20saber%20como%20ser%20consultor%20InConcreto.">Quero ser consultor</a></p></div></div>
+</section>
+</main>
+
+<footer id="contato">
+  <div class="pe">
+    <h2>Fale com quem projeta e fabrica</h2>
+    <p class="fones"><a href="https://wa.me/5521969920175" target="_blank" rel="noopener">(21) 96992-0175</a><a href="mailto:contato@inconcreto.com.br">contato@inconcreto.com.br</a></p>
+  </div>
+  <div class="fim"><img src="img/logo-branco.webp" alt="InConcreto ICF flatwall" width="560" height="286" loading="lazy"><p>Fôrmas ICF para paredes, lajes e divisórias.<br>Fabricação em MG, SP e RJ.</p><p><a href="https://www.instagram.com/icf.inconcreto" target="_blank" rel="noopener">Instagram</a> <a href="https://www.facebook.com/icf.inconcreto" target="_blank" rel="noopener">Facebook</a> <a href="https://www.youtube.com/user/icfdobrasil" target="_blank" rel="noopener">YouTube</a></p></div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
